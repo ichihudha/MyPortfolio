@@ -197,36 +197,18 @@ width: 250px;
 border-radius: 12px;}*/
 
 /*portfoloio gallery*/
-/*#portfolio h2{color: black;}*/
-
 #portfolio h2{margin-bottom: 15px;}
 
 #portfolio p{margin-bottom: 100px;}
 
-.gallery{display: flex;
-justify-content: center;
-flex-wrap: wrap;
-gap: 25px;}
-
-.galleryitem{width: 250px;
-height: 250px;
-background-color: #1e293b;
-border-radius: 12px;
-overflow: hidden;
-display: flex;
-align-items: center;
-justify-content: center;}
-
-.galleryitem:hover{transform: translateY(-5px);}
-
-.galleryitem img {width: 100%;
-height: 250px;
-object-fit: cover;
-padding: 10px;
-display: block;}
-
 .galleryitem h3{padding: 15px;
 color: white;}
+
+.galleryitem img{width: 100%;
+height: 250px;
+object-fit: contain;
+padding: 10px;
+cursor: pointer;}
 
 /*feedback*/
 #feedback h2{margin-bottom: 15px;}
